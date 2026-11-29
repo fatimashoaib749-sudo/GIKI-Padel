@@ -1,0 +1,7 @@
+# Minimal Supabase CLI config for this project.
+# `npx supabase link --project-ref <ref>` connects it to your hosted project.
+project_id = "giki-padel"
+
+[functions.slot-finder]
+# Only signed-in users (valid Supabase JWT) can call the AI Slot Finder.
+verify_jwt = true

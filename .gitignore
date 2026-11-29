@@ -1,0 +1,33 @@
+# Dependencies & build output
+node_modules
+dist
+
+# Environment files and secrets (only the template is committed)
+.env
+.env.*
+!.env.example
+*.local
+supabase/.env
+supabase/functions/.env
+supabase/functions/**/.env
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
+
+# Supabase CLI local state (contains project link / connection details)
+supabase/.temp
+supabase/.branches
+
+# Hosting & tooling local state
+.netlify
+.vercel
+.claude/settings.local.json
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "local-test",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--mode", "localtest", "--port", "5199", "--strictPort"],
+      "port": 5199
+    },
+    {
+      "name": "live",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--port", "5198", "--strictPort"],
+      "port": 5198
+    }
+  ]
+}
